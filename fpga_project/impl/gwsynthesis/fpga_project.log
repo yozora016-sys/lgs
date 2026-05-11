@@ -1,0 +1,62 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'E:\fpga\fpga_project\src\flash_ctrl.v'
+Analyzing Verilog file 'E:\fpga\fpga_project\src\font_rom.v'
+Analyzing Verilog file 'E:\fpga\fpga_project\src\gowin_user_flash\gowin_user_flash.v'
+Analyzing Verilog file 'E:\fpga\fpga_project\src\i2c_master.v'
+Analyzing Verilog file 'E:\fpga\fpga_project\src\keypad_scanner.v'
+Analyzing Verilog file 'E:\fpga\fpga_project\src\oled_ctrl.v'
+Analyzing Verilog file 'E:\fpga\fpga_project\src\password_fsm.v'
+Analyzing Verilog file 'E:\fpga\fpga_project\src\top_lock_system.v'
+WARN  (EX3073) : Port 'busy' remains unconnected for this instance("E:\fpga\fpga_project\src\top_lock_system.v":78)
+WARN  (EX3073) : Port 'data_rd' remains unconnected for this instance("E:\fpga\fpga_project\src\top_lock_system.v":80)
+Compiling module 'top_lock_system'("E:\fpga\fpga_project\src\top_lock_system.v":3)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("E:\fpga\fpga_project\src\top_lock_system.v":14)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\top_lock_system.v":28)
+Compiling module 'keypad_scanner'("E:\fpga\fpga_project\src\keypad_scanner.v":3)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 16("E:\fpga\fpga_project\src\keypad_scanner.v":19)
+WARN  (EX3791) : Expression size 3 truncated to fit in target size 2("E:\fpga\fpga_project\src\keypad_scanner.v":53)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("E:\fpga\fpga_project\src\keypad_scanner.v":64)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("E:\fpga\fpga_project\src\keypad_scanner.v":106)
+Compiling module 'password_fsm'("E:\fpga\fpga_project\src\password_fsm.v":3)
+WARN  (EX3791) : Expression size 27 truncated to fit in target size 26("E:\fpga\fpga_project\src\password_fsm.v":81)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("E:\fpga\fpga_project\src\password_fsm.v":117)
+Compiling module 'flash_ctrl'("E:\fpga\fpga_project\src\flash_ctrl.v":3)
+Compiling module 'Gowin_User_Flash'("E:\fpga\fpga_project\src\gowin_user_flash\gowin_user_flash.v":10)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\flash_ctrl.v":81)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\flash_ctrl.v":92)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\flash_ctrl.v":100)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\flash_ctrl.v":109)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\flash_ctrl.v":122)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\flash_ctrl.v":129)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 25("E:\fpga\fpga_project\src\flash_ctrl.v":141)
+Compiling module 'oled_ctrl'("E:\fpga\fpga_project\src\oled_ctrl.v":3)
+Extracting RAM for identifier 'init_rom'("E:\fpga\fpga_project\src\oled_ctrl.v":33)
+Compiling module 'font_rom'("E:\fpga\fpga_project\src\font_rom.v":6)
+WARN  (EX3791) : Expression size 6 truncated to fit in target size 5("E:\fpga\fpga_project\src\oled_ctrl.v":129)
+WARN  (EX3791) : Expression size 5 truncated to fit in target size 4("E:\fpga\fpga_project\src\oled_ctrl.v":160)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("E:\fpga\fpga_project\src\oled_ctrl.v":164)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("E:\fpga\fpga_project\src\oled_ctrl.v":167)
+Compiling module 'i2c_master(CLK_HZ=27000000,I2C_HZ=400000)'("E:\fpga\fpga_project\src\i2c_master.v":9)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 3("E:\fpga\fpga_project\src\i2c_master.v":136)
+NOTE  (EX0101) : Current top module is "top_lock_system"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+WARN  (NL0002) : The module "font_rom" instantiated to "u_font" is swept in optimizing("E:\fpga\fpga_project\src\oled_ctrl.v":86)
+[95%] Generate netlist file "E:\fpga\fpga_project\impl\gwsynthesis\fpga_project.vg" completed
+[100%] Generate report file "E:\fpga\fpga_project\impl\gwsynthesis\fpga_project_syn.rpt.html" completed
+GowinSynthesis finish

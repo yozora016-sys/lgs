@@ -1,0 +1,72 @@
+[
+ {
+  "InstFile" : "E:/fpga/fpga_project/src/top_lock_system.v",
+  "InstLine" : 3,
+  "InstName" : "top_lock_system",
+  "ModuleFile" : "E:/fpga/fpga_project/src/top_lock_system.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "top_lock_system",
+  "SubInsts" : [
+   {
+    "InstFile" : "E:/fpga/fpga_project/src/top_lock_system.v",
+    "InstLine" : 33,
+    "InstName" : "u_keypad",
+    "ModuleFile" : "E:/fpga/fpga_project/src/keypad_scanner.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "keypad_scanner"
+   },
+   {
+    "InstFile" : "E:/fpga/fpga_project/src/top_lock_system.v",
+    "InstLine" : 42,
+    "InstName" : "u_fsm",
+    "ModuleFile" : "E:/fpga/fpga_project/src/password_fsm.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "password_fsm"
+   },
+   {
+    "InstFile" : "E:/fpga/fpga_project/src/top_lock_system.v",
+    "InstLine" : 51,
+    "InstName" : "u_flash",
+    "ModuleFile" : "E:/fpga/fpga_project/src/flash_ctrl.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "flash_ctrl",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/fpga/fpga_project/src/flash_ctrl.v",
+      "InstLine" : 23,
+      "InstName" : "u_flash",
+      "ModuleFile" : "E:/fpga/fpga_project/src/gowin_user_flash/gowin_user_flash.v",
+      "ModuleLine" : 10,
+      "ModuleName" : "Gowin_User_Flash"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/fpga/fpga_project/src/top_lock_system.v",
+    "InstLine" : 78,
+    "InstName" : "u_oled",
+    "ModuleFile" : "E:/fpga/fpga_project/src/oled_ctrl.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "oled_ctrl",
+    "SubInsts" : [
+     {
+      "InstFile" : "E:/fpga/fpga_project/src/oled_ctrl.v",
+      "InstLine" : 82,
+      "InstName" : "u_font",
+      "ModuleFile" : "E:/fpga/fpga_project/src/font_rom.v",
+      "ModuleLine" : 6,
+      "ModuleName" : "font_rom"
+     }
+    ]
+   },
+   {
+    "InstFile" : "E:/fpga/fpga_project/src/top_lock_system.v",
+    "InstLine" : 80,
+    "InstName" : "u_i2c",
+    "ModuleFile" : "E:/fpga/fpga_project/src/i2c_master.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "i2c_master"
+   }
+  ]
+ }
+]

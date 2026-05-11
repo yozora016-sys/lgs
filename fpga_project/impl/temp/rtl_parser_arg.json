@@ -1,0 +1,45 @@
+{
+ "Device" : "GW1NR-9C",
+ "Files" : [
+  {
+   "Path" : "E:/fpga/fpga_project/src/flash_ctrl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/fpga/fpga_project/src/font_rom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/fpga/fpga_project/src/gowin_user_flash/gowin_user_flash.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/fpga/fpga_project/src/i2c_master.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/fpga/fpga_project/src/keypad_scanner.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/fpga/fpga_project/src/oled_ctrl.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/fpga/fpga_project/src/password_fsm.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "E:/fpga/fpga_project/src/top_lock_system.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "E:/fpga/fpga_project/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

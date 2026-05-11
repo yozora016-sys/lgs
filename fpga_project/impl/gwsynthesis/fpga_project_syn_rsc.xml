@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top_lock_system" Register="34" Alu="31" Lut="19" T_Register="289(34)" T_Alu="51(31)" T_Lut="837(19)">
+ <SubModule name="u_keypad" Register="37" Alu="4" Lut="79" T_Register="37(37)" T_Alu="4(4)" T_Lut="79(79)"/>
+ <SubModule name="u_fsm" Register="66" Alu="16" Lut="117" T_Register="66(66)" T_Alu="16(16)" T_Lut="117(117)"/>
+ <SubModule name="u_flash" Register="65" Lut="93" T_Register="65(65)" T_Lut="93(93)">
+  <SubModule name="u_flash"/>
+ </SubModule>
+ <SubModule name="u_oled" Register="37" Lut="423" T_Register="37(37)" T_Lut="423(423)"/>
+ <SubModule name="u_i2c" Register="50" Lut="106" T_Register="50(50)" T_Lut="106(106)"/>
+</Module>
